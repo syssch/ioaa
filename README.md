@@ -23,9 +23,17 @@ To publish videos, choose one of:
 
 ### Wiring up video URLs
 
-1. Edit `playlists.json`: for each lesson set `"youtubeId": "<11-char YouTube ID>"` and/or `"videoUrl": "<public URL>"`; optionally set `"playlistId"` on the unit.
-2. Run `python3 scripts/sync_playlists.py` to regenerate `data/courses.json` and `data/courses.js`.
+The owner chose **YouTube upload + unit playlists**, matching `syssch/phyo`. The upload is automated by two scripts:
+
+1. One-time Google authorization (run locally, in a browser signed in as the YouTube channel owner):
+   - In Google Cloud Console, enable **YouTube Data API v3**, configure the OAuth consent screen (add your Google account as a Test user), and create an **OAuth client ID → Desktop app**. Download `client_secret.json`.
+   - Run `python3 scripts/youtube_oauth.py --client-secrets /path/to/client_secret.json`. This saves a refresh token to `~/.config/ioaa-youtube/token.json` (chmod 600, never committed).
+2. Upload in quota-sized batches: `python3 scripts/upload_ioaa_youtube.py --limit 4` (default quota ≈ 4 lessons/day; ~17 days for all 65 unless raised). Use `--dry-run` to preview, `--unit U10` for one unit, `--privacy public|unlisted` (default `unlisted`).
+   - Each lesson uploads its MP4, PNG cover, English and `zh-Hant` SRT subtitles, creates its unit playlist if needed, and adds the video to that playlist.
+   - The script writes every `youtubeId` and `playlistId` back to `playlists.json` after each video, then run `python3 scripts/sync_playlists.py` to regenerate `data/courses.json` and `data/courses.js`.
 3. Commit and push to `main`. GitHub Pages updates automatically, and the "Video pending hosting" notice disappears once all 65 lessons are wired.
+
+Alternatively, edit `playlists.json` by hand: set `"youtubeId": "<11-char YouTube ID>"` on each lesson and `"playlistId"` on each unit, then run `python3 scripts/sync_playlists.py` and push.
 
 ## Features adapted from `syssch/phyo`
 
