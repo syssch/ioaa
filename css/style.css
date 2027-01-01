@@ -2484,38 +2484,9 @@ a {
   flex-wrap: wrap;
 }
 
-.btn-hero-primary,
-.btn-hero-ghost {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 18px;
-  border-radius: var(--radius-md);
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: transform 0.15s ease, background 0.15s ease;
-}
-
-.btn-hero-primary {
-  background: #fbbf24;
-  color: #0f2147;
-  box-shadow: 0 6px 18px rgba(251, 191, 36, 0.25);
-}
-
-.btn-hero-primary:hover {
-  background: #fcd34d;
-  transform: translateY(-1px);
-}
-
-.btn-hero-ghost {
-  background: rgba(255, 255, 255, 0.09);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  color: #e2e8f0;
-}
-
-.btn-hero-ghost:hover {
-  background: rgba(255, 255, 255, 0.16);
+.hero-cta-row .module-note-btn {
+  padding: 10px 16px;
+  font-size: 13.5px;
 }
 
 @media (max-width: 720px) {
