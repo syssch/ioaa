@@ -20,6 +20,7 @@ so about 4 lessons per day unless the quota is raised.
 import argparse
 import json
 import mimetypes
+import os
 import sys
 import urllib.error
 import urllib.parse
@@ -34,6 +35,9 @@ TOKEN_URL = "https://oauth2.googleapis.com/token"
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3"
 SITE = "https://syssch.github.io/ioaa/"
+# python.org macOS builds can lack a CA bundle; use the system roots.
+if sys.platform == "darwin" and not os.environ.get("SSL_CERT_FILE"):
+    os.environ["SSL_CERT_FILE"] = "/private/etc/ssl/cert.pem"
 
 
 def load_token(path):

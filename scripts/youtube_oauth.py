@@ -30,6 +30,9 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.force-ssl",
 ]
 TOKEN_URL = "https://oauth2.googleapis.com/token"
+# python.org macOS builds can lack a CA bundle; use the system roots.
+if sys.platform == "darwin" and not os.environ.get("SSL_CERT_FILE"):
+    os.environ["SSL_CERT_FILE"] = "/private/etc/ssl/cert.pem"
 
 
 def load_client(secrets_path):
