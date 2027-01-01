@@ -2336,6 +2336,16 @@ a {
   justify-content: center;
 }
 
+.training-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.training-two-col .module-note-btn {
+  width: 100%;
+  flex: initial;
+}
+
 @media (max-width: 720px) {
   .training-section { padding: 22px 0 26px; }
 }
