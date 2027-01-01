@@ -2240,6 +2240,144 @@ a {
   }
 }
 
+/* ---------- Unified SYSS Physics entry-page design ---------- */
+
+.platform-bar {
+  border-bottom: 1px solid rgba(147, 197, 253, 0.16);
+  background: rgba(7, 17, 38, 0.45);
+}
+
+.platform-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  flex-wrap: wrap;
+}
+
+.platform-brand {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.platform-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.platform-link {
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.platform-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.platform-link.is-active {
+  background: rgba(96, 165, 250, 0.2);
+  border: 1px solid rgba(147, 197, 253, 0.38);
+  color: #ffffff;
+}
+
+.site-header {
+  overflow: hidden;
+}
+
+.hero-ornament {
+  position: absolute;
+  top: -80px;
+  right: -60px;
+  width: 420px;
+  height: 420px;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(251, 191, 36, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.34);
+  color: #fde68a;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hero-cta-row {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-hero-primary,
+.btn-hero-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn-hero-primary {
+  background: #fbbf24;
+  color: #0f2147;
+  box-shadow: 0 6px 18px rgba(251, 191, 36, 0.25);
+}
+
+.btn-hero-primary:hover {
+  background: #fcd34d;
+  transform: translateY(-1px);
+}
+
+.btn-hero-ghost {
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e2e8f0;
+}
+
+.btn-hero-ghost:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+@media (max-width: 720px) {
+  .hero-ornament {
+    width: 260px;
+    height: 260px;
+    top: -40px;
+    right: -90px;
+  }
+  .hero-badge {
+    display: none;
+  }
+  .platform-bar-inner {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
