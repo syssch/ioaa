@@ -2243,6 +2243,20 @@ a {
 
 /* ---------- Training for HKOAA materials section ---------- */
 
+.ioaa-course-intro {
+  background: var(--bg-subtle);
+  border-top: 2px solid var(--accent);
+  border-bottom: 1px solid var(--border-light);
+  padding: 22px 0;
+  scroll-margin-top: 164px;
+}
+
+.ioaa-course-intro .module-header {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
 .training-section {
   background: var(--bg-surface);
   border-bottom: 1px solid var(--border-light);
