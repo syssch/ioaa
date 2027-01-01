@@ -1,0 +1,901 @@
+{
+  "siteTitle": "IOAA · International Olympiad on Astronomy and Astrophysics",
+  "instructor": "張仕 Mr. Cheung Shi",
+  "school": "Sing Yin Secondary School",
+  "unitCount": 10,
+  "notesFolderUrl": null,
+  "updatedAt": "2027-01-01",
+  "playlists": [
+    {
+      "id": "U0",
+      "code": "U0",
+      "unit": 0,
+      "title": "Start here",
+      "track": "foundation",
+      "summary": "What the International Olympiad on Astronomy and Astrophysics tests, the event format, and a plan for training.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/00-01_Start_here_and_maths_toolkit.pdf",
+        "title": "IOAA Teaching Notes 0 and 1 — Start here, and maths toolkit"
+      },
+      "videos": [
+        {
+          "id": "0-1",
+          "ep": 1,
+          "title": "What does the IOAA test, and how do I train for it?",
+          "duration": "7:32",
+          "seconds": 452,
+          "poster": "thumbs/0-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U1",
+      "code": "U1",
+      "unit": 1,
+      "title": "Maths toolkit",
+      "track": "foundation",
+      "summary": "Estimation, rounding, derivatives, integration, numerical solving and vectors for astronomy problems.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/00-01_Start_here_and_maths_toolkit.pdf",
+        "title": "IOAA Teaching Notes 0 and 1 — Start here, and maths toolkit"
+      },
+      "videos": [
+        {
+          "id": "1-1",
+          "ep": 1,
+          "title": "How do I estimate, round and approximate?",
+          "duration": "8:23",
+          "seconds": 503,
+          "poster": "thumbs/1-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "1-2",
+          "ep": 2,
+          "title": "What can a derivative tell me?",
+          "duration": "7:40",
+          "seconds": 460,
+          "poster": "thumbs/1-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "1-3",
+          "ep": 3,
+          "title": "How do I add up a quantity that keeps changing?",
+          "duration": "7:26",
+          "seconds": 446,
+          "poster": "thumbs/1-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "1-4",
+          "ep": 4,
+          "title": "What if the equation has no neat solution?",
+          "duration": "7:08",
+          "seconds": 428,
+          "poster": "thumbs/1-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "1-5",
+          "ep": 5,
+          "title": "How do vectors save work?",
+          "duration": "7:32",
+          "seconds": 452,
+          "poster": "thumbs/1-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U2",
+      "code": "U2",
+      "unit": 2,
+      "title": "Sky, coordinates and time",
+      "track": "core",
+      "summary": "Celestial sphere, spherical triangles, sidereal and solar time, coordinate systems, eclipses and planetary visibility.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/02_Sky_coordinates_and_time.pdf",
+        "title": "IOAA Teaching Notes 2 — Sky, coordinates and time"
+      },
+      "videos": [
+        {
+          "id": "2-1",
+          "ep": 1,
+          "title": "Can I see this star tonight?",
+          "duration": "8:45",
+          "seconds": 525,
+          "poster": "thumbs/2-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-2",
+          "ep": 2,
+          "title": "How do I solve a triangle on the sky?",
+          "duration": "10:57",
+          "seconds": 657,
+          "poster": "thumbs/2-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-3",
+          "ep": 3,
+          "title": "How long is the day, and where does the Sun set?",
+          "duration": "7:59",
+          "seconds": 479,
+          "poster": "thumbs/2-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-4",
+          "ep": 4,
+          "title": "What time is it by the stars?",
+          "duration": "8:39",
+          "seconds": 519,
+          "poster": "thumbs/2-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-5",
+          "ep": 5,
+          "title": "Why is a sundial wrong?",
+          "duration": "8:25",
+          "seconds": 505,
+          "poster": "thumbs/2-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-6",
+          "ep": 6,
+          "title": "Which sky am I measuring?",
+          "duration": "8:33",
+          "seconds": 513,
+          "poster": "thumbs/2-6.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-7",
+          "ep": 7,
+          "title": "Where does the Moon's shadow fall, and for how long?",
+          "duration": "8:22",
+          "seconds": 502,
+          "poster": "thumbs/2-7.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-8",
+          "ep": 8,
+          "title": "Where is the planet, and how bright is it?",
+          "duration": "9:12",
+          "seconds": 552,
+          "poster": "thumbs/2-8.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "2-9",
+          "ep": 9,
+          "title": "What changes when I move, and what passes in front?",
+          "duration": "8:47",
+          "seconds": 527,
+          "poster": "thumbs/2-9.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U3",
+      "code": "U3",
+      "unit": 3,
+      "title": "Orbits and gravity",
+      "track": "core",
+      "summary": "Kepler's laws, orbital energy, ephemerides, binary systems, spacecraft manoeuvres, ground tracks and tidal forces.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/03_Orbits_and_gravity.pdf",
+        "title": "IOAA Teaching Notes 3 — Orbits and gravity"
+      },
+      "videos": [
+        {
+          "id": "3-1",
+          "ep": 1,
+          "title": "What fixes an orbit?",
+          "duration": "7:44",
+          "seconds": 464,
+          "poster": "thumbs/3-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "3-2",
+          "ep": 2,
+          "title": "How fast and how far, at any point?",
+          "duration": "7:48",
+          "seconds": 468,
+          "poster": "thumbs/3-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "3-3",
+          "ep": 3,
+          "title": "Where is the planet on a given day?",
+          "duration": "8:02",
+          "seconds": 482,
+          "poster": "thumbs/3-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "3-4",
+          "ep": 4,
+          "title": "How do two bodies share an orbit?",
+          "duration": "8:21",
+          "seconds": 501,
+          "poster": "thumbs/3-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "3-5",
+          "ep": 5,
+          "title": "How does a spacecraft change its orbit?",
+          "duration": "8:12",
+          "seconds": 492,
+          "poster": "thumbs/3-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "3-6",
+          "ep": 6,
+          "title": "What path does a satellite draw on the ground?",
+          "duration": "8:09",
+          "seconds": 489,
+          "poster": "thumbs/3-6.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "3-7",
+          "ep": 7,
+          "title": "When does gravity pull things apart?",
+          "duration": "7:57",
+          "seconds": 477,
+          "poster": "thumbs/3-7.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "3-8",
+          "ep": 8,
+          "title": "How do we weigh a cluster?",
+          "duration": "7:52",
+          "seconds": 472,
+          "poster": "thumbs/3-8.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U4",
+      "code": "U4",
+      "unit": 4,
+      "title": "Light and stars",
+      "track": "core",
+      "summary": "Magnitude systems, blackbody radiation, spectral lines, extinction, variable stars, stellar structure and evolution.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/04_Light_and_stars.pdf",
+        "title": "IOAA Teaching Notes 4 — Light and stars"
+      },
+      "videos": [
+        {
+          "id": "4-1",
+          "ep": 1,
+          "title": "How bright is a star really?",
+          "duration": "7:56",
+          "seconds": 476,
+          "poster": "thumbs/4-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "4-2",
+          "ep": 2,
+          "title": "What does colour tell us?",
+          "duration": "7:07",
+          "seconds": 427,
+          "poster": "thumbs/4-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "4-3",
+          "ep": 3,
+          "title": "What do spectral lines tell us?",
+          "duration": "8:14",
+          "seconds": 494,
+          "poster": "thumbs/4-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "4-4",
+          "ep": 4,
+          "title": "How much light does dust take?",
+          "duration": "7:34",
+          "seconds": 454,
+          "poster": "thumbs/4-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "4-5",
+          "ep": 5,
+          "title": "How do changing stars give sizes and distances?",
+          "duration": "8:36",
+          "seconds": 516,
+          "poster": "thumbs/4-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "4-6",
+          "ep": 6,
+          "title": "What holds a star up?",
+          "duration": "7:13",
+          "seconds": 433,
+          "poster": "thumbs/4-6.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "4-7",
+          "ep": 7,
+          "title": "Where does the energy come from?",
+          "duration": "7:25",
+          "seconds": 445,
+          "poster": "thumbs/4-7.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "4-8",
+          "ep": 8,
+          "title": "How does mass decide a star's life?",
+          "duration": "7:11",
+          "seconds": 431,
+          "poster": "thumbs/4-8.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U5",
+      "code": "U5",
+      "unit": 5,
+      "title": "Compact objects",
+      "track": "core",
+      "summary": "White dwarfs, neutron stars, black holes, accretion, gravitational waves, relativistic jets and Hawking radiation.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/05_Compact_objects.pdf",
+        "title": "IOAA Teaching Notes 5 — Compact objects"
+      },
+      "videos": [
+        {
+          "id": "5-1",
+          "ep": 1,
+          "title": "What holds up a dead star?",
+          "duration": "8:33",
+          "seconds": 513,
+          "poster": "thumbs/5-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "5-2",
+          "ep": 2,
+          "title": "How does light move near a black hole?",
+          "duration": "7:50",
+          "seconds": 470,
+          "poster": "thumbs/5-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "5-3",
+          "ep": 3,
+          "title": "Why is falling gas so bright?",
+          "duration": "7:23",
+          "seconds": 443,
+          "poster": "thumbs/5-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "5-4",
+          "ep": 4,
+          "title": "What do gravitational waves tell us?",
+          "duration": "7:22",
+          "seconds": 442,
+          "poster": "thumbs/5-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "5-5",
+          "ep": 5,
+          "title": "Can a jet beat light, and can a black hole die?",
+          "duration": "7:03",
+          "seconds": 423,
+          "poster": "thumbs/5-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U6",
+      "code": "U6",
+      "unit": 6,
+      "title": "Galaxies and cosmology",
+      "track": "core",
+      "summary": "Galaxy masses and rotation, the ISM, redshift, cosmological parameters, distance ladder, CMB and gravitational lensing.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/06_Galaxies_and_cosmology.pdf",
+        "title": "IOAA Teaching Notes 6 — Galaxies and cosmology"
+      },
+      "videos": [
+        {
+          "id": "6-1",
+          "ep": 1,
+          "title": "How do we weigh a galaxy?",
+          "duration": "7:21",
+          "seconds": 441,
+          "poster": "thumbs/6-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "6-2",
+          "ep": 2,
+          "title": "How do we map our own galaxy from inside?",
+          "duration": "7:45",
+          "seconds": 465,
+          "poster": "thumbs/6-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "6-3",
+          "ep": 3,
+          "title": "What is between the stars?",
+          "duration": "7:01",
+          "seconds": 421,
+          "poster": "thumbs/6-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "6-4",
+          "ep": 4,
+          "title": "What does redshift measure?",
+          "duration": "8:20",
+          "seconds": 500,
+          "poster": "thumbs/6-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "6-5",
+          "ep": 5,
+          "title": "How does its content drive the universe?",
+          "duration": "7:38",
+          "seconds": 458,
+          "poster": "thumbs/6-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "6-6",
+          "ep": 6,
+          "title": "How far away is a distant galaxy?",
+          "duration": "7:48",
+          "seconds": 468,
+          "poster": "thumbs/6-6.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "6-7",
+          "ep": 7,
+          "title": "What is left from the hot beginning?",
+          "duration": "7:56",
+          "seconds": 476,
+          "poster": "thumbs/6-7.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "6-8",
+          "ep": 8,
+          "title": "How does gravity bend and delay light?",
+          "duration": "8:30",
+          "seconds": 510,
+          "poster": "thumbs/6-8.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U7",
+      "code": "U7",
+      "unit": 7,
+      "title": "Telescopes and detectors",
+      "track": "lab",
+      "summary": "Aperture and focal ratio, diffraction and seeing, exposure time, detector noise and interferometry.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/07_Telescopes_and_detectors.pdf",
+        "title": "IOAA Teaching Notes 7 — Telescopes and detectors"
+      },
+      "videos": [
+        {
+          "id": "7-1",
+          "ep": 1,
+          "title": "What do aperture and focal length do?",
+          "duration": "7:39",
+          "seconds": 459,
+          "poster": "thumbs/7-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "7-2",
+          "ep": 2,
+          "title": "What limits the sharpness of an image?",
+          "duration": "7:42",
+          "seconds": 462,
+          "poster": "thumbs/7-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "7-3",
+          "ep": 3,
+          "title": "How long must we expose?",
+          "duration": "8:45",
+          "seconds": 525,
+          "poster": "thumbs/7-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "7-4",
+          "ep": 4,
+          "title": "How do many small dishes act as one?",
+          "duration": "8:16",
+          "seconds": 496,
+          "poster": "thumbs/7-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U8",
+      "code": "U8",
+      "unit": 8,
+      "title": "Planets and the Sun",
+      "track": "lab",
+      "summary": "Exoplanet detection, equilibrium temperature, comets, space weather and solar storm travel time.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/08_Planets_and_the_Sun.pdf",
+        "title": "IOAA Teaching Notes 8 — Planets and the Sun"
+      },
+      "videos": [
+        {
+          "id": "8-1",
+          "ep": 1,
+          "title": "How do we find a planet that we cannot see?",
+          "duration": "8:57",
+          "seconds": 537,
+          "poster": "thumbs/8-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "8-2",
+          "ep": 2,
+          "title": "How warm is a planet or a comet?",
+          "duration": "8:32",
+          "seconds": 512,
+          "poster": "thumbs/8-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "8-3",
+          "ep": 3,
+          "title": "When does a solar storm reach the Earth?",
+          "duration": "9:21",
+          "seconds": 561,
+          "poster": "thumbs/8-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U9",
+      "code": "U9",
+      "unit": 9,
+      "title": "Data analysis lab",
+      "track": "lab",
+      "summary": "Uncertainties, graph-making, linearisation, hand-fitting a best line and writing a complete IOAA data paper.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/09_Data_analysis_lab.pdf",
+        "title": "IOAA Teaching Notes 9 — Data analysis lab"
+      },
+      "videos": [
+        {
+          "id": "9-1",
+          "ep": 1,
+          "title": "How sure are we?",
+          "duration": "10:38",
+          "seconds": 638,
+          "poster": "thumbs/9-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "9-2",
+          "ep": 2,
+          "title": "How do we draw a graph that earns all its marks?",
+          "duration": "8:47",
+          "seconds": 527,
+          "poster": "thumbs/9-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "9-3",
+          "ep": 3,
+          "title": "How do we turn a curve into a line?",
+          "duration": "10:10",
+          "seconds": 610,
+          "poster": "thumbs/9-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "9-4",
+          "ep": 4,
+          "title": "How do we fit a line by hand?",
+          "duration": "9:16",
+          "seconds": 556,
+          "poster": "thumbs/9-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "9-5",
+          "ep": 5,
+          "title": "What does a set of numbers tell us?",
+          "duration": "11:05",
+          "seconds": 665,
+          "poster": "thumbs/9-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "9-6",
+          "ep": 6,
+          "title": "How do we finish a whole data paper?",
+          "duration": "8:11",
+          "seconds": 491,
+          "poster": "thumbs/9-6.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "9-7",
+          "ep": 7,
+          "title": "How does a picture become a light curve?",
+          "duration": "9:25",
+          "seconds": 565,
+          "poster": "thumbs/9-7.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    },
+    {
+      "id": "U10",
+      "code": "U10",
+      "unit": 10,
+      "title": "Observation lab",
+      "track": "lab",
+      "summary": "Finding your way in the sky, angular measurement by eye and hand, star charts, planetarium practice and telescope setup.",
+      "playlistId": null,
+      "playlistUrl": null,
+      "notes": {
+        "pdf": "notes/10_Observation_lab.pdf",
+        "title": "IOAA Teaching Notes 10 — Observation lab"
+      },
+      "videos": [
+        {
+          "id": "10-1",
+          "ep": 1,
+          "title": "How do we find our way in the sky?",
+          "duration": "8:35",
+          "seconds": 515,
+          "poster": "thumbs/10-1.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "10-2",
+          "ep": 2,
+          "title": "How do we measure with eyes and hands?",
+          "duration": "8:06",
+          "seconds": 486,
+          "poster": "thumbs/10-2.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "10-3",
+          "ep": 3,
+          "title": "How do we read a star chart?",
+          "duration": "8:05",
+          "seconds": 485,
+          "poster": "thumbs/10-3.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "10-4",
+          "ep": 4,
+          "title": "What can we measure under a planetarium dome?",
+          "duration": "8:21",
+          "seconds": 501,
+          "poster": "thumbs/10-4.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "10-5",
+          "ep": 5,
+          "title": "How do we set up and align a telescope?",
+          "duration": "8:24",
+          "seconds": 504,
+          "poster": "thumbs/10-5.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "10-6",
+          "ep": 6,
+          "title": "How do we find a faint object?",
+          "duration": "7:25",
+          "seconds": 445,
+          "poster": "thumbs/10-6.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        },
+        {
+          "id": "10-7",
+          "ep": 7,
+          "title": "Which constellation is it in?",
+          "duration": "8:44",
+          "seconds": 524,
+          "poster": "thumbs/10-7.png",
+          "youtubeId": null,
+          "videoUrl": null,
+          "playlistId": null
+        }
+      ]
+    }
+  ]
+}

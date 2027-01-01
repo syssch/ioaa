@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IOAA · International Olympiad on Astronomy and Astrophysics</title>
+  <meta name="description" content="A complete 65-lesson IOAA video course by 張仕 Mr. Cheung Shi, Sing Yin Secondary School, with PDF teaching notes for every unit — from maths tools and sky coordinates to orbits, stars, galaxies, telescopes, data analysis and observation lab.">
+  <meta property="og:title" content="IOAA · International Olympiad on Astronomy and Astrophysics">
+  <meta property="og:description" content="65 structured video lessons across 10 units plus an introduction, with full PDF teaching notes by Mr. Cheung Shi, Sing Yin Secondary School.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to lessons</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-top">
+        <a href="./" class="brand" id="brand-home" aria-label="IOAA Video Course Home">
+          <img src="favicon.svg" alt="" width="44" height="44" class="brand-icon">
+          <div class="brand-text">
+            <span class="brand-eyebrow">Sing Yin Secondary School · 張仕 Mr. Cheung Shi</span>
+            <h1 class="brand-title">IOAA Video Course</h1>
+          </div>
+        </a>
+
+        <div class="header-links">
+          <a href="https://syssch.github.io/phyo/" class="header-link" target="_blank" rel="noopener noreferrer">
+            <span>PhO Physics Series</span>
+            <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="header-body">
+        <div class="header-copy">
+          <p class="hero-desc">
+            A complete video course for the International Olympiad on Astronomy and Astrophysics — from mathematical tools, the celestial sphere and orbits to stars, galaxies, telescopes, data analysis and hands-on observation.
+          </p>
+          <div class="hero-stats" id="hero-stats" aria-label="Course overview"></div>
+        </div>
+
+        <div class="header-actions">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="9" cy="9" r="6"/>
+              <path d="M13.5 13.5L17.5 17.5" stroke-linecap="round"/>
+            </svg>
+            <input id="search-input" type="search" placeholder="Search lessons (e.g. orbit, redshift, uncertainty)…" autocomplete="off" aria-label="Search lessons">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          </div>
+
+          <div class="progress-card" id="progress-card">
+            <div class="progress-card-top">
+              <span class="progress-label">Study Progress</span>
+              <span class="progress-count" id="progress-count">0 / 65 watched</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-wrap">
+              <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+            </div>
+            <div class="progress-card-bottom">
+              <button type="button" class="btn-resume" id="btn-resume">
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M4 3l9 5-9 5V3z"/></svg>
+                <span id="btn-resume-label">Start U0 ep01</span>
+              </button>
+              <button type="button" class="btn-text-subtle" id="btn-reset-progress" hidden>Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="module-nav" id="module-nav" aria-label="Course units">
+    <div class="container module-nav-inner">
+      <div class="filter-primary-row">
+        <div class="filter-primary-left">
+          <div class="view-segment" id="view-segment" role="tablist" aria-label="Course view"></div>
+          <button
+            type="button"
+            class="topics-trigger"
+            id="btn-topics-menu"
+            aria-expanded="false"
+            aria-controls="topics-drawer">
+            <span class="topics-trigger-badge" id="topics-trigger-badge" hidden></span>
+            <span class="topics-trigger-label" id="topics-trigger-label">Topics</span>
+            <svg class="topics-chevron" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="module-nav-tools">
+          <button type="button" class="filter-chip" id="btn-unwatched-only" aria-pressed="false">
+            <span class="filter-dot" aria-hidden="true"></span>
+            <span>Unwatched</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="module-code-strip-wrap">
+        <div class="module-tabs" id="module-tabs" role="tablist" aria-label="Jump to unit"></div>
+      </div>
+    </div>
+
+    <div class="topics-drawer" id="topics-drawer" hidden>
+      <div class="container topics-drawer-inner">
+        <div class="topics-drawer-head">
+          <div class="topics-drawer-heading">
+            <span class="topics-drawer-title">Browse by Unit</span>
+            <span class="topics-drawer-hint" id="topics-drawer-hint"></span>
+          </div>
+          <button type="button" class="topics-drawer-close" id="btn-close-topics" aria-label="Close topics menu">
+            <span>Close</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="topics-grid" id="topics-grid"></div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="theater-section" id="theater-section" hidden aria-label="Video player">
+    <div class="container theater-inner">
+      <div class="theater-topbar">
+        <div class="theater-breadcrumb" id="theater-breadcrumb"></div>
+        <button type="button" class="btn-close-theater" id="btn-close-theater" aria-label="Close video player">
+          <span>Close player</span>
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="theater-grid">
+        <div class="theater-primary">
+          <div class="player-frame" id="player-frame">
+            <div class="player-slot" id="player-slot"><div id="youtube-player"></div></div>
+            <div class="video-pending" id="video-pending" hidden>
+              <img class="video-pending-poster" id="video-pending-poster" src="" alt="">
+              <div class="video-pending-overlay">
+                <div class="video-pending-card">
+                  <span class="video-pending-kicker" id="video-pending-kicker">Video pending hosting</span>
+                  <p class="video-pending-title" id="video-pending-title"></p>
+                  <p class="video-pending-desc" id="video-pending-desc"></p>
+                  <div class="video-pending-actions" id="video-pending-actions"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="now-playing-bar">
+            <div class="now-playing-info">
+              <div class="now-playing-meta">
+                <span class="code-pill" id="np-code"></span>
+                <span class="ep-mono" id="np-ep"></span>
+                <span class="dot-sep" aria-hidden="true">·</span>
+                <span class="ep-mono" id="np-duration"></span>
+              </div>
+              <h2 class="now-playing-title" id="np-title"></h2>
+            </div>
+
+            <div class="now-playing-actions">
+              <button type="button" class="btn-action btn-watched-toggle" id="btn-mark-watched" aria-pressed="false">
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.2 8.4l3 3 6.6-6.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span id="btn-mark-watched-label">Mark watched</span>
+              </button>
+              <a class="btn-action btn-action--note" id="btn-note" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 2.5h5.5L13 6v7.5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" stroke-linejoin="round"/><path d="M9.5 2.5V6H13" stroke-linejoin="round"/></svg>
+                <span>Notes PDF</span>
+              </a>
+              <button type="button" class="btn-action" id="btn-copy-link">
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 9.5l3-3M5 7L3.8 8.2a2.5 2.5 0 003.5 3.5L8.5 10.5M11 9l1.2-1.2a2.5 2.5 0 00-3.5-3.5L7.5 5.5" stroke-linecap="round"/></svg>
+                <span id="btn-copy-link-label">Copy link</span>
+              </button>
+              <a class="btn-action" id="btn-open-video" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                <span id="btn-open-video-label">YouTube</span>
+                <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="lesson-nav-bar">
+            <button type="button" class="lesson-nav-btn" id="btn-prev-ep">
+              <span class="lesson-nav-dir">← Previous</span>
+              <span class="lesson-nav-name" id="prev-ep-name"></span>
+            </button>
+            <button type="button" class="lesson-nav-btn lesson-nav-btn-next" id="btn-next-ep">
+              <span class="lesson-nav-dir">Next →</span>
+              <span class="lesson-nav-name" id="next-ep-name"></span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="theater-queue" aria-label="Unit lesson list">
+          <div class="queue-header">
+            <div>
+              <h3 class="queue-title" id="queue-title"></h3>
+              <p class="queue-subtitle" id="queue-subtitle"></p>
+            </div>
+            <a class="queue-yt-link" id="queue-yt-link" href="#" target="_blank" rel="noopener noreferrer" title="Open playlist on YouTube" hidden>
+              <span>Playlist</span>
+              <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M5 11L11 5M6 5h5v5"/></svg>
+            </a>
+          </div>
+          <ol class="queue-list" id="queue-list"></ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="container main-content">
+    <div class="hosting-notice" id="hosting-notice" hidden>
+      <span id="hosting-notice-text"></span>
+    </div>
+
+    <div class="active-filter-banner" id="active-filter-banner" hidden>
+      <span id="active-filter-text"></span>
+      <button type="button" class="btn-clear-filters" id="btn-clear-filters">Show all lessons</button>
+    </div>
+
+    <div id="modules-container" class="modules-container"></div>
+    <section id="notes-library-section" class="notes-library-section" aria-label="Course PDF notes" hidden></section>
+
+    <div class="empty-state" id="empty-state" hidden>
+      <p class="empty-title">No matching lessons or notes found</p>
+      <p class="empty-desc">Try a different keyword or clear the current filter.</p>
+      <button type="button" class="btn-primary" id="btn-empty-reset">Reset filters</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>IOAA · International Olympiad on Astronomy and Astrophysics</strong>
+        <span>Sing Yin Secondary School · 張仕 Mr. Cheung Shi</span>
+      </div>
+      <div class="footer-meta">
+        <span class="kbd-hints">Shortcuts: <kbd>/</kbd> search · <kbd>←</kbd><kbd>→</kbd> prev/next · <kbd>Esc</kbd> close player</span>
+        <a href="https://syssch.github.io/phyo/" target="_blank" rel="noopener noreferrer">PhO Physics Video Series ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/courses.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
