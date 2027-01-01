@@ -133,7 +133,7 @@ def upload_video(assets, mod, video, privacy):
             "categoryId": "27",  # Education
             "defaultLanguage": "en",
         },
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False},
+        "status": {"privacyStatus": privacy, "embeddable": True, "selfDeclaredMadeForKids": False},
     }
     init_req = urllib.request.Request(
         f"{UPLOAD}/videos?uploadType=resumable&part=snippet,status",
@@ -269,6 +269,12 @@ def main():
         try:
             result = upload_video(assets, mod, video, args.privacy)
             vid = result["id"]
+            # Ensure embedding is allowed from any site, including the course page.
+            try:
+                api("PUT", f"{API}/videos?part=status",
+                    json.dumps({"id": vid, "status": {"embeddable": True}}).encode())
+            except Exception as e:
+                print(f"  embed setting warning: {str(e)[:200]}", file=sys.stderr, flush=True)
             if assets["png"]:
                 upload_thumbnail(vid, assets["png"])
             if assets["en"]:
