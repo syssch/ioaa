@@ -1427,6 +1427,16 @@ a {
   margin-top: 48px;
 }
 
+.reference-section {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light);
+}
+
+.reference-section .note-card {
+  max-width: 460px;
+}
+
 .notes-library-section.is-standalone {
   margin-top: 0;
 }
