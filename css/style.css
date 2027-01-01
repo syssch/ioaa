@@ -2241,6 +2241,138 @@ a {
   }
 }
 
+/* ---------- Training for HKOAA materials section ---------- */
+
+.training-section {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-light);
+  padding: 28px 0 32px;
+  scroll-margin-top: 164px;
+}
+
+.training-total {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.training-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.training-group {
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+  padding: 14px 18px;
+}
+
+.training-group-summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.training-group-summary::-webkit-details-marker {
+  display: none;
+}
+
+.training-group-summary::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+  flex-shrink: 0;
+}
+
+.training-group[open] .training-group-summary::before {
+  transform: rotate(45deg);
+}
+
+.training-group-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+.training-group-count {
+  margin-left: auto;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.training-group-desc {
+  margin: 8px 0 14px;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+}
+
+.training-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+}
+
+.training-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  box-shadow: var(--shadow-xs);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.training-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+}
+
+.training-card-title {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink-primary);
+}
+
+.training-card-meta {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 720px) {
+  .training-grid { grid-template-columns: 1fr; }
+  .training-section { padding: 22px 0 26px; }
+}
+
 /* ---------- Canonical SYSS Physics top bar (identical on all five sites) ---------- */
 .syss-bar {
   position: sticky;

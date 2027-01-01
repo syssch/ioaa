@@ -1,0 +1,183 @@
+{
+  "groups": [
+    {
+      "id": "hkoaa-2026",
+      "title": "HKOAA 2026 Training",
+      "desc": "Syllabus, formula sheet, and six sessions of teaching notes and practice sets."
+    },
+    {
+      "id": "mock-papers",
+      "title": "Mock Papers & Selection Test",
+      "desc": "Bilingual HKOAA 2026 mock papers and the IOAA 2026 selection test."
+    },
+    {
+      "id": "maps-reference",
+      "title": "Sky Maps & Reference",
+      "desc": "Hong Kong sky maps, seasonal star maps, and the deep-sky object appendix."
+    }
+  ],
+  "items": [
+    {
+      "group": "maps-reference",
+      "title": "Appendix DSO",
+      "path": "training/maps-reference/Appendix_DSO.pdf",
+      "sizeMb": 36.0
+    },
+    {
+      "group": "mock-papers",
+      "title": "HKOAA 2026 Mock Paper I Bilingual",
+      "path": "training/mock-papers/HKOAA_2026_Mock_Paper_I_Bilingual.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "mock-papers",
+      "title": "HKOAA 2026 Mock Paper II Bilingual",
+      "path": "training/mock-papers/HKOAA_2026_Mock_Paper_II_Bilingual.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "mock-papers",
+      "title": "HKOAA 2026 Mock Paper III Bilingual",
+      "path": "training/mock-papers/HKOAA_2026_Mock_Paper_III_Bilingual.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "mock-papers",
+      "title": "HKOAA 2026 Mock Paper IV Bilingual",
+      "path": "training/mock-papers/HKOAA_2026_Mock_Paper_IV_Bilingual.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "mock-papers",
+      "title": "HKOAA 2026 Mock Papers (Combined)",
+      "path": "training/mock-papers/HKOAA_2026_Mock_Papers_Combined.pdf",
+      "sizeMb": 0.5
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA Syllabus 2026",
+      "path": "training/hkoaa-2026/HKOAA_Syllabus_2026.pdf",
+      "sizeMb": 0.5
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Formula Sheet",
+      "path": "training/hkoaa-2026/HKOAA_2026_Formula_Sheet.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session1 Practice Set",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session1_Practice_Set.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session1 Teaching Notes",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session1_Teaching_Notes.pdf",
+      "sizeMb": 2.4
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session2 Practice Set",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session2_Practice_Set.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session2 Teaching Notes",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session2_Teaching_Notes.pdf",
+      "sizeMb": 4.0
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session3 Practice Set",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session3_Practice_Set.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session3 Teaching Notes",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session3_Teaching_Notes.pdf",
+      "sizeMb": 46.0
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session4 Practice Set",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session4_Practice_Set.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session4 Teaching Notes",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session4_Teaching_Notes.pdf",
+      "sizeMb": 3.8
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session5 Practice Set",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session5_Practice_Set.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session5 Teaching Notes",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session5_Teaching_Notes.pdf",
+      "sizeMb": 4.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session6 Practice Set",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session6_Practice_Set.pdf",
+      "sizeMb": 0.1
+    },
+    {
+      "group": "hkoaa-2026",
+      "title": "HKOAA 2026 Session6 Teaching Notes",
+      "path": "training/hkoaa-2026/HKOAA_2026_Session6_Teaching_Notes.pdf",
+      "sizeMb": 2.5
+    },
+    {
+      "group": "maps-reference",
+      "title": "Hong Kong Sky Maps (without constellations)",
+      "path": "training/maps-reference/Hong_Kong_Sky_Maps_without_constellations.pdf",
+      "sizeMb": 0.3
+    },
+    {
+      "group": "mock-papers",
+      "title": "IOAA 2026 TST",
+      "path": "training/mock-papers/IOAA_2026_TST.pdf",
+      "sizeMb": 1.5
+    },
+    {
+      "group": "maps-reference",
+      "title": "Star Map Autum",
+      "path": "training/maps-reference/Star_Map_Autum.pdf",
+      "sizeMb": 0.8
+    },
+    {
+      "group": "maps-reference",
+      "title": "Star Map combined",
+      "path": "training/maps-reference/Star_Map_combined.pdf",
+      "sizeMb": 3.0
+    },
+    {
+      "group": "maps-reference",
+      "title": "Star Map Spring",
+      "path": "training/maps-reference/Star_Map_Spring.pdf",
+      "sizeMb": 0.7
+    },
+    {
+      "group": "maps-reference",
+      "title": "Star Map Summer",
+      "path": "training/maps-reference/Star_Map_Summer.pdf",
+      "sizeMb": 0.7
+    },
+    {
+      "group": "maps-reference",
+      "title": "Star Map Winter",
+      "path": "training/maps-reference/Star_Map_Winter.pdf",
+      "sizeMb": 0.9
+    }
+  ]
+}
