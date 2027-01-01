@@ -15,8 +15,8 @@ window.IOAA_DATA = {
       "title": "Start here",
       "fullTitle": "U0 Start here",
       "summary": "What the International Olympiad on Astronomy and Astrophysics tests, the event format, and a plan for training.",
-      "playlistId": null,
-      "playlistUrl": null,
+      "playlistId": "PLVYWPgx4AALM",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLVYWPgx4AALM",
       "totalSeconds": 452,
       "notes": {
         "pdf": "notes/00-01_Start_here_and_maths_toolkit.pdf",
@@ -30,9 +30,9 @@ window.IOAA_DATA = {
           "duration": "7:32",
           "seconds": 452,
           "poster": "thumbs/0-1.png",
-          "youtubeId": null,
+          "youtubeId": "v9glzsugTWU",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLVYWPgx4AALM"
         }
       ]
     },
@@ -44,8 +44,8 @@ window.IOAA_DATA = {
       "title": "Maths toolkit",
       "fullTitle": "U1 Maths toolkit",
       "summary": "Estimation, rounding, derivatives, integration, numerical solving and vectors for astronomy problems.",
-      "playlistId": null,
-      "playlistUrl": null,
+      "playlistId": "PLPdXWpliK9r0",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPdXWpliK9r0",
       "totalSeconds": 2289,
       "notes": {
         "pdf": "notes/00-01_Start_here_and_maths_toolkit.pdf",
@@ -59,9 +59,9 @@ window.IOAA_DATA = {
           "duration": "8:23",
           "seconds": 503,
           "poster": "thumbs/1-1.png",
-          "youtubeId": null,
+          "youtubeId": "gRHb2l3sRM4",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-2",
@@ -70,9 +70,9 @@ window.IOAA_DATA = {
           "duration": "7:40",
           "seconds": 460,
           "poster": "thumbs/1-2.png",
-          "youtubeId": null,
+          "youtubeId": "HcKmj6sdyiw",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-3",
@@ -81,9 +81,9 @@ window.IOAA_DATA = {
           "duration": "7:26",
           "seconds": 446,
           "poster": "thumbs/1-3.png",
-          "youtubeId": null,
+          "youtubeId": "eTKEpqjm8-8",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-4",
@@ -94,7 +94,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/1-4.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-5",
@@ -105,7 +105,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/1-5.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         }
       ]
     },

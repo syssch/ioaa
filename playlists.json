@@ -13,8 +13,8 @@
       "title": "Start here",
       "track": "foundation",
       "summary": "What the International Olympiad on Astronomy and Astrophysics tests, the event format, and a plan for training.",
-      "playlistId": null,
-      "playlistUrl": null,
+      "playlistId": "PLVYWPgx4AALM",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLVYWPgx4AALM",
       "notes": {
         "pdf": "notes/00-01_Start_here_and_maths_toolkit.pdf",
         "title": "IOAA Teaching Notes 0 and 1 — Start here, and maths toolkit"
@@ -27,9 +27,9 @@
           "duration": "7:32",
           "seconds": 452,
           "poster": "thumbs/0-1.png",
-          "youtubeId": null,
+          "youtubeId": "v9glzsugTWU",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLVYWPgx4AALM"
         }
       ]
     },
@@ -40,8 +40,8 @@
       "title": "Maths toolkit",
       "track": "foundation",
       "summary": "Estimation, rounding, derivatives, integration, numerical solving and vectors for astronomy problems.",
-      "playlistId": null,
-      "playlistUrl": null,
+      "playlistId": "PLPdXWpliK9r0",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLPdXWpliK9r0",
       "notes": {
         "pdf": "notes/00-01_Start_here_and_maths_toolkit.pdf",
         "title": "IOAA Teaching Notes 0 and 1 — Start here, and maths toolkit"
@@ -54,9 +54,9 @@
           "duration": "8:23",
           "seconds": 503,
           "poster": "thumbs/1-1.png",
-          "youtubeId": null,
+          "youtubeId": "gRHb2l3sRM4",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-2",
@@ -65,9 +65,9 @@
           "duration": "7:40",
           "seconds": 460,
           "poster": "thumbs/1-2.png",
-          "youtubeId": null,
+          "youtubeId": "HcKmj6sdyiw",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-3",
@@ -76,9 +76,9 @@
           "duration": "7:26",
           "seconds": 446,
           "poster": "thumbs/1-3.png",
-          "youtubeId": null,
+          "youtubeId": "eTKEpqjm8-8",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-4",

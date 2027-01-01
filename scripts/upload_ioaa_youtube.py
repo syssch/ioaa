@@ -193,13 +193,12 @@ def upload_thumbnail(video_id, png_path):
 
 
 def upload_caption(video_id, srt_path, language, name):
-    meta = {"snippet": {
-        "videoId": video_id, "language": language, "name": name,
-        "trackKind": "standard", "isDraft": False,
-    }}
+    meta = {"snippet": {"videoId": video_id, "language": language, "name": name}}
     ctype, body = multipart([
         ({"Content-Type": "application/json; charset=UTF-8"}, json.dumps(meta).encode()),
-        ({"Content-Type": "application/x-subrip; charset=UTF-8"}, srt_path.read_bytes()),
+        # YouTube's captions.insert rejects text/plain and application/x-subrip here;
+        # application/octet-stream is accepted for the SRT payload.
+        ({"Content-Type": "application/octet-stream"}, srt_path.read_bytes()),
     ])
     api("POST", f"{UPLOAD}/captions?part=snippet&sync=false", body, ctype)
 
