@@ -234,7 +234,7 @@ def main():
     ap.add_argument("--token", default=str(TOKEN_DEFAULT))
     ap.add_argument("--limit", type=int, default=4, help="Max new lessons to upload this run (default 4 ≈ 1 day quota)")
     ap.add_argument("--unit", help="Only this unit code, e.g. U10")
-    ap.add_argument("--privacy", choices=["unlisted", "public", "private"], default="unlisted")
+    ap.add_argument("--privacy", choices=["unlisted", "public", "private"], default="public")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
