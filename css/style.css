@@ -2330,46 +2330,22 @@ a {
   color: var(--ink-secondary);
 }
 
-.training-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 10px;
-}
-
-.training-card {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 12px 14px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-sm);
-  text-decoration: none;
-  box-shadow: var(--shadow-xs);
-  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
-}
-
-.training-card:hover {
-  border-color: var(--accent-border);
-  box-shadow: var(--shadow-sm);
-  transform: translateY(-1px);
-}
-
-.training-card-title {
-  font-size: 13.5px;
-  font-weight: 600;
-  line-height: 1.35;
-  color: var(--ink-primary);
-}
-
-.training-card-meta {
+.training-card-size {
   font-family: var(--font-mono);
   font-size: 11.5px;
   color: var(--ink-muted);
 }
 
+.training-group .note-card {
+  gap: 8px;
+}
+
+.training-group .note-card-actions .module-note-btn {
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
 @media (max-width: 720px) {
-  .training-grid { grid-template-columns: 1fr; }
   .training-section { padding: 22px 0 26px; }
 }
 
