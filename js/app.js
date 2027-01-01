@@ -613,7 +613,7 @@
             </div>
             <div class="module-header-meta">
               ${progressHtml}
-              <span class="module-stats">${mod.videos.length} lessons · ${formatDurationTotal(mod.totalSeconds)}</span>
+              <span class="module-stats">${mod.videos.length} lesson${mod.videos.length === 1 ? '' : 's'} · ${formatDurationTotal(mod.totalSeconds)}</span>
               <div class="module-header-actions">
                 ${notesHtml}
                 ${playlistHtml}
