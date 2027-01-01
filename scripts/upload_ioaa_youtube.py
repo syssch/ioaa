@@ -266,20 +266,28 @@ def main():
                   f"zh={bool(assets['zh'])}, png={bool(assets['png'])}")
             continue
         print(f"Uploading {label} ...", flush=True)
-        result = upload_video(assets, mod, video, args.privacy)
-        vid = result["id"]
-        if assets["png"]:
-            upload_thumbnail(vid, assets["png"])
-        if assets["en"]:
-            upload_caption(vid, assets["en"], "en", "English")
-        if assets["zh"]:
-            upload_caption(vid, assets["zh"], "zh-Hant", "繁體中文")
-        pid = ensure_playlist(mod, args.privacy)
-        add_to_playlist(pid, vid)
-        video["youtubeId"] = vid
-        video["playlistId"] = pid
-        save_config()
-        print(f"  -> https://www.youtube.com/watch?v={vid} (playlist {pid})", flush=True)
+        try:
+            result = upload_video(assets, mod, video, args.privacy)
+            vid = result["id"]
+            if assets["png"]:
+                upload_thumbnail(vid, assets["png"])
+            if assets["en"]:
+                upload_caption(vid, assets["en"], "en", "English")
+            if assets["zh"]:
+                upload_caption(vid, assets["zh"], "zh-Hant", "繁體中文")
+            pid = ensure_playlist(mod, args.privacy)
+            add_to_playlist(pid, vid)
+            video["youtubeId"] = vid
+            video["playlistId"] = pid
+            save_config()
+            print(f"  -> https://www.youtube.com/watch?v={vid} (playlist {pid})", flush=True)
+        except Exception as e:
+            save_config()
+            msg = str(e)
+            print(f"  FAILED: {msg[:400]}", file=sys.stderr, flush=True)
+            if "quotaExceeded" in msg or "quota" in msg.lower():
+                print("Daily quota reached; stopping this batch.", flush=True)
+                break
     save_config()
 
 
