@@ -2,7 +2,7 @@
 
 Live site: **https://syssch.github.io/ioaa/**
 
-The completed 65-lesson IOAA Video Course website for Sing Yin Secondary School by 張仕 Mr. Cheung Shi — structured like the [PhO Physics Olympiad site](https://syssch.github.io/phyo/), with a hero overview, search, per-device study progress, unit tabs, a topics drawer, lesson cards with local cover thumbnails, and PDF teaching notes for every unit.
+The completed 65-lesson IOAA Video Course website for Sing Yin Secondary School  — structured like the [PhO Physics Olympiad site](https://syssch.github.io/phyo/), with a hero overview, search, per-device study progress, unit tabs, a topics drawer, lesson cards with local cover thumbnails, and PDF teaching notes for every unit.
 
 ## Course contents
 
