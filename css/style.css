@@ -2304,13 +2304,6 @@ a {
   transform: rotate(45deg);
 }
 
-.training-group-title {
-  font-family: var(--font-display);
-  font-size: 16px;
-  font-weight: 800;
-  color: var(--ink-primary);
-}
-
 .training-group-count {
   margin-left: auto;
   padding: 3px 10px;
@@ -2326,8 +2319,6 @@ a {
 
 .training-group-desc {
   margin: 8px 0 14px;
-  font-size: 13.5px;
-  color: var(--ink-secondary);
 }
 
 .training-card-size {
