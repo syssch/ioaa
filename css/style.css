@@ -2248,7 +2248,7 @@ a {
   border-top: 2px solid var(--accent);
   border-bottom: 1px solid var(--border-light);
   padding: 22px 0;
-  scroll-margin-top: 164px;
+  scroll-margin-top: -92px;
 }
 
 .ioaa-course-intro .module-header {
@@ -2261,7 +2261,9 @@ a {
   background: var(--bg-surface);
   border-bottom: 1px solid var(--border-light);
   padding: 28px 0 32px;
-  scroll-margin-top: 164px;
+  /* html scroll-padding-top is 160px for sticky module nav; cancel most of it
+     here so this section (above the module nav) lands just below the 52px top bar. */
+  scroll-margin-top: -92px;
 }
 
 .training-total {
