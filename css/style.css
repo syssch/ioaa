@@ -2737,7 +2737,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 220px;
+  height: 250px;
   padding: 14px;
   background: var(--bg-subtle);
   border: 1px solid var(--border-light);
