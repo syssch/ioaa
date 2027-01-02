@@ -4,7 +4,7 @@ window.IOAA_DATA = {
   "instructor": "張仕 Mr. Cheung Shi",
   "school": "Sing Yin Secondary School",
   "unitCount": 10,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "notesFolderUrl": null,
   "modules": [
     {
@@ -92,7 +92,7 @@ window.IOAA_DATA = {
           "duration": "7:08",
           "seconds": 428,
           "poster": "thumbs/1-4.png",
-          "youtubeId": null,
+          "youtubeId": "5p2SUskbxeo",
           "videoUrl": null,
           "playlistId": "PLPdXWpliK9r0"
         },
@@ -103,7 +103,7 @@ window.IOAA_DATA = {
           "duration": "7:32",
           "seconds": 452,
           "poster": "thumbs/1-5.png",
-          "youtubeId": null,
+          "youtubeId": "7P4Pr2RUTWo",
           "videoUrl": null,
           "playlistId": "PLPdXWpliK9r0"
         }
@@ -117,8 +117,8 @@ window.IOAA_DATA = {
       "title": "Sky, coordinates and time",
       "fullTitle": "U2 Sky, coordinates and time",
       "summary": "Celestial sphere, spherical triangles, sidereal and solar time, coordinate systems, eclipses and planetary visibility.",
-      "playlistId": null,
-      "playlistUrl": null,
+      "playlistId": "PLLw6TETGObrc",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLLw6TETGObrc",
       "totalSeconds": 4779,
       "notes": {
         "pdf": "notes/02_Sky_coordinates_and_time.pdf",
@@ -132,9 +132,9 @@ window.IOAA_DATA = {
           "duration": "8:45",
           "seconds": 525,
           "poster": "thumbs/2-1.png",
-          "youtubeId": null,
+          "youtubeId": "WFGlJRqdnfc",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-2",
@@ -143,9 +143,9 @@ window.IOAA_DATA = {
           "duration": "10:57",
           "seconds": 657,
           "poster": "thumbs/2-2.png",
-          "youtubeId": null,
+          "youtubeId": "0_qM381-4e4",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-3",
@@ -156,7 +156,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/2-3.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-4",
@@ -167,7 +167,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/2-4.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-5",
@@ -178,7 +178,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/2-5.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-6",
@@ -189,7 +189,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/2-6.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-7",
@@ -200,7 +200,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/2-7.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-8",
@@ -211,7 +211,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/2-8.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-9",
@@ -222,7 +222,7 @@ window.IOAA_DATA = {
           "poster": "thumbs/2-9.png",
           "youtubeId": null,
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         }
       ]
     },

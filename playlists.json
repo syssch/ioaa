@@ -87,9 +87,9 @@
           "duration": "7:08",
           "seconds": 428,
           "poster": "thumbs/1-4.png",
-          "youtubeId": null,
+          "youtubeId": "5p2SUskbxeo",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         },
         {
           "id": "1-5",
@@ -98,9 +98,9 @@
           "duration": "7:32",
           "seconds": 452,
           "poster": "thumbs/1-5.png",
-          "youtubeId": null,
+          "youtubeId": "7P4Pr2RUTWo",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLPdXWpliK9r0"
         }
       ]
     },
@@ -111,8 +111,8 @@
       "title": "Sky, coordinates and time",
       "track": "core",
       "summary": "Celestial sphere, spherical triangles, sidereal and solar time, coordinate systems, eclipses and planetary visibility.",
-      "playlistId": null,
-      "playlistUrl": null,
+      "playlistId": "PLLw6TETGObrc",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLLw6TETGObrc",
       "notes": {
         "pdf": "notes/02_Sky_coordinates_and_time.pdf",
         "title": "IOAA Teaching Notes 2 — Sky, coordinates and time"
@@ -125,9 +125,9 @@
           "duration": "8:45",
           "seconds": 525,
           "poster": "thumbs/2-1.png",
-          "youtubeId": null,
+          "youtubeId": "WFGlJRqdnfc",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-2",
@@ -136,9 +136,9 @@
           "duration": "10:57",
           "seconds": 657,
           "poster": "thumbs/2-2.png",
-          "youtubeId": null,
+          "youtubeId": "0_qM381-4e4",
           "videoUrl": null,
-          "playlistId": null
+          "playlistId": "PLLw6TETGObrc"
         },
         {
           "id": "2-3",
